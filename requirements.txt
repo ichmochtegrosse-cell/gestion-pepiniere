@@ -1,0 +1,20 @@
+# Environnement technique requis
+
+## Base de données
+PostgreSQL >= 17.0
+
+## Java
+JDK >= 17 (recommandé : Eclipse Temurin 17)
+
+## Build
+Apache Maven >= 3.9.0
+
+## Dépendances Maven (gérées automatiquement)
+org.openjfx:javafx-controls:17.0.6
+org.openjfx:javafx-graphics:17.0.6
+org.openjfx:javafx-base:17.0.6
+org.openjfx:javafx-fxml:17.0.6
+org.postgresql:postgresql:42.7.3
+
+## Système
+macOS 12+ / Windows 10+ / Linux Ubuntu 20+
