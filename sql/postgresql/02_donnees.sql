@@ -1,0 +1,100 @@
+BEGIN;
+
+-- Clients
+INSERT INTO Client VALUES (1,'KONAN YVES','0701234501');
+INSERT INTO Client VALUES (2,'BAMBA FATOUMATA','0701234502');
+INSERT INTO Client VALUES (3,'OUEDRAOGO ALI','0701234503');
+INSERT INTO Client VALUES (4,'COULIBALY AMI','0701234504');
+INSERT INTO Client VALUES (5,'DIALLO IBRAHIM','0701234505');
+INSERT INTO Client VALUES (6,'TOURE MARIAM','0701234506');
+INSERT INTO Client VALUES (7,'KONE SEYDOU','0701234507');
+INSERT INTO Client VALUES (8,'DOSSO AMINATA','0701234508');
+INSERT INTO Client VALUES (9,'TRAORE MOUSSA','0701234509');
+INSERT INTO Client VALUES (10,'KOUASSI ERIC','0701234510');
+INSERT INTO Client VALUES (11,'ASSI BERTRAND','0701234511');
+INSERT INTO Client VALUES (12,'BROU PATRICIA','0701234512');
+
+-- Articles
+INSERT INTO Article VALUES (1,'Manguier greffe',5000.00,50);
+INSERT INTO Article VALUES (2,'Avocatier',3500.00,80);
+INSERT INTO Article VALUES (3,'Palmier royal',12000.00,20);
+INSERT INTO Article VALUES (4,'Rosier rouge',1500.00,150);
+INSERT INTO Article VALUES (5,'Hibiscus',2000.00,100);
+INSERT INTO Article VALUES (6,'Manguier local',3000.00,60);
+INSERT INTO Article VALUES (7,'Citronnier',4000.00,40);
+INSERT INTO Article VALUES (8,'Bananier nain',2500.00,70);
+INSERT INTO Article VALUES (9,'Mais hybride',500.00,500);
+INSERT INTO Article VALUES (10,'Manioc selectionne',800.00,300);
+INSERT INTO Article VALUES (11,'Orchidee blanche',8000.00,25);
+INSERT INTO Article VALUES (12,'Ananas Victoria',1200.00,200);
+
+-- Commandes
+INSERT INTO Commande VALUES (1,'2000-06-01',5);
+INSERT INTO Commande VALUES (2,'2000-06-01',3);
+INSERT INTO Commande VALUES (3,'2000-06-02',10);
+INSERT INTO Commande VALUES (4,'2000-06-02',7);
+INSERT INTO Commande VALUES (5,'2000-06-02',10);
+INSERT INTO Commande VALUES (6,'2000-06-03',10);
+INSERT INTO Commande VALUES (7,'2000-06-03',2);
+INSERT INTO Commande VALUES (8,'2000-06-04',10);
+INSERT INTO Commande VALUES (9,'2000-06-04',1);
+INSERT INTO Commande VALUES (10,'2000-06-05',10);
+INSERT INTO Commande VALUES (11,'2000-06-05',4);
+INSERT INTO Commande VALUES (12,'2000-06-06',10);
+
+-- Lignes de commande
+INSERT INTO LigneCommande VALUES (1,1,5);
+INSERT INTO LigneCommande VALUES (1,4,10);
+INSERT INTO LigneCommande VALUES (2,2,3);
+INSERT INTO LigneCommande VALUES (3,1,2);
+INSERT INTO LigneCommande VALUES (3,6,4);
+INSERT INTO LigneCommande VALUES (4,5,8);
+INSERT INTO LigneCommande VALUES (5,3,1);
+INSERT INTO LigneCommande VALUES (5,7,3);
+INSERT INTO LigneCommande VALUES (6,9,20);
+INSERT INTO LigneCommande VALUES (6,10,15);
+INSERT INTO LigneCommande VALUES (7,11,2);
+INSERT INTO LigneCommande VALUES (8,4,5);
+INSERT INTO LigneCommande VALUES (8,8,6);
+INSERT INTO LigneCommande VALUES (9,2,4);
+INSERT INTO LigneCommande VALUES (10,1,3);
+INSERT INTO LigneCommande VALUES (10,12,10);
+INSERT INTO LigneCommande VALUES (11,6,7);
+INSERT INTO LigneCommande VALUES (12,3,2);
+
+-- Livraisons
+INSERT INTO Livraison VALUES (1,'2000-06-03');
+INSERT INTO Livraison VALUES (2,'2000-06-04');
+INSERT INTO Livraison VALUES (3,'2000-06-04');
+INSERT INTO Livraison VALUES (4,'2000-06-05');
+INSERT INTO Livraison VALUES (5,'2000-06-06');
+INSERT INTO Livraison VALUES (6,'2000-06-07');
+
+-- Details Livraisons
+INSERT INTO DetailLivraison VALUES (1,1,1,5);
+INSERT INTO DetailLivraison VALUES (1,1,4,10);
+INSERT INTO DetailLivraison VALUES (1,2,2,3);
+INSERT INTO DetailLivraison VALUES (2,3,1,2);
+INSERT INTO DetailLivraison VALUES (2,3,6,4);
+INSERT INTO DetailLivraison VALUES (3,5,3,1);
+INSERT INTO DetailLivraison VALUES (3,5,7,3);
+INSERT INTO DetailLivraison VALUES (3,4,5,8);
+INSERT INTO DetailLivraison VALUES (4,6,9,20);
+INSERT INTO DetailLivraison VALUES (4,6,10,15);
+INSERT INTO DetailLivraison VALUES (4,7,11,2);
+INSERT INTO DetailLivraison VALUES (5,8,4,5);
+INSERT INTO DetailLivraison VALUES (5,8,8,6);
+INSERT INTO DetailLivraison VALUES (5,9,2,4);
+INSERT INTO DetailLivraison VALUES (6,10,1,3);
+INSERT INTO DetailLivraison VALUES (6,10,12,10);
+INSERT INTO DetailLivraison VALUES (6,12,3,2);
+
+COMMIT;
+
+-- Verification
+SELECT 'Client'         AS table_name, COUNT(*) AS nb FROM Client
+UNION ALL SELECT 'Article',            COUNT(*) FROM Article
+UNION ALL SELECT 'Commande',           COUNT(*) FROM Commande
+UNION ALL SELECT 'LigneCommande',      COUNT(*) FROM LigneCommande
+UNION ALL SELECT 'Livraison',          COUNT(*) FROM Livraison
+UNION ALL SELECT 'DetailLivraison',    COUNT(*) FROM DetailLivraison;

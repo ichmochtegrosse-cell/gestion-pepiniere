@@ -1,0 +1,11 @@
+pepiniere/dao/ClientDAO.class
+pepiniere/ui/MainApp$1.class
+pepiniere/model/Client.class
+pepiniere/ui/CommandeView.class
+pepiniere/util/DatabaseConnection.class
+pepiniere/dao/ArticleDAO.class
+pepiniere/ui/ArticleView.class
+pepiniere/model/Article.class
+pepiniere/ui/ClientView.class
+pepiniere/ui/MainApp.class
+pepiniere/ui/MainApp$Role.class
